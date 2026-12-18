@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+    
+<html lang="pt-BR">
+    <head>   
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Turbo Net</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+    </head>
+
+    <body>
+        <div class="test">
+
+            <div id="titulo">
+                <img src="imagens/8107146.png" alt="Logo">
+                <h1>Turbo Net</h1>
+            </div>
+
+            <form id="formulario">
+                <label for="nome">Digite o nome</label>
+                <input type="text" id="nome" placeholder="Digite seu nome">
+
+                <label for="plano">Escolha um plano:</label>
+                <select id="plano">  
+                    <option value="">Plano - valores</option>
+                    <option value="79.90">200 Mega R$ 79,90</option>  
+                    <option value="99.90">400 Mega R$ 99,90</option>  
+                    <option value="129.90">600 Mega R$ 129,90</option>  
+                    <option value="159.90">1 Giga R$ 159,90</option>
+                </select>
+
+                <label for="adicional">Escolha um serviço adicional:</label>
+                <select id="adicional">
+                    <option value="">Serviço - Valor mensal</option>
+                    <option value="0">Nenhum R$ 0,00</option>
+                    <option value="29.90">Streaming R$ 29,90</option>
+                    <option value="19.90">Telefonia fixa R$ 19,90</option>
+                    <option value="39.90">Streaming + Telefonia R$ 39,90</option>
+                </select>
+
+                <button type="submit">Simular contratação</button>
+
+                <button id="limpar" type="reset">Limpar</button>
+                
+                <div id="resultado">
+
+                </div>
+
+            </form>
+        </div> 
+
+    </body>
+</html>
